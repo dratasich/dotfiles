@@ -1,7 +1,7 @@
 ---
 # Local provisioning: core CLI packages + chezmoi init/apply.
 # Scope: git, editor, shell, terminal, cli-tools, keepassxc, syncthing.
-# IDEs/docker/runtimes stay manual (Sync/configs/install/*.install).
+# IDEs/docker/runtimes stay manual.
 #
 #   ansible-playbook provision/site.yml --ask-become-pass [-e profile=work]
 - name: Provision workstation (core CLI)
