@@ -4,7 +4,7 @@
 
 # vscode (github copilot)
 # https://github.com/orgs/community/discussions/32285#discussioncomment-4776853
-set -xg NODE_EXTRA_CA_CERTS /etc/ssl/certs/
+set -xg NODE_EXTRA_CA_CERTS /etc/ssl/certs/ca-certificates.crt
 
 # Java
 set -xg JAVA_HOME /usr/lib/jvm/default-java
@@ -32,6 +32,9 @@ set -xga PATH $GOPATH/bin
 
 # gaming
 set -xg MANGOHUD 1
+
+# tools installed via bun (e.g. omp)
+set -U fish_user_paths /home/denise/.bun/bin
 
 {{- if .useKeePassXC }}
 # godeez — token from KeePassXC entry "godeez" (password field);
