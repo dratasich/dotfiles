@@ -1,0 +1,15 @@
+# Personal SSH client config, managed by chezmoi.
+#
+# Work hosts live in the separate work repo; drop extra local files into
+# ~/.ssh/config.d/ and they are picked up here.
+Include ~/.ssh/config.d/*
+
+Host github.com
+    HostName github.com
+    User dratasich
+    PreferredAuthentications publickey
+
+# raspberry pi a (for alarm system)
+Host pia
+    HostName pia
+    User pi
