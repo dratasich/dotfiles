@@ -1,0 +1,5 @@
+# Personal SSH client config, managed by chezmoi.
+Host github.com
+    HostName github.com
+    User dratasich
+    PreferredAuthentications publickey

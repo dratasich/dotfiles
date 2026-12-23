@@ -27,7 +27,7 @@ keepassxc, syncthing). IDEs, docker, language runtimes: manual.
 ## Layout
 
 - `dot_config/` — chezmoi source for `~/.config` (editor, shell, terminal, ai-agent)
-- `dot_ssh/private_config` — `~/.ssh/config` (mode 0600); includes `~/.ssh/config.d/*` for extra hosts (work config lives in the separate work repo)
+- `private_dot_ssh/config` — `~/.ssh/config` (mode 0700)
 - `.chezmoi.toml.tmpl` — per-machine data, values come from `provision/vars/<profile>.yml` (`bootstrap.sh [personal|work]`)
 - `bootstrap.sh` — distro detect, install git+ansible, run playbook
 - `provision/` — Ansible (localhost): packages, shell, syncthing unit,
