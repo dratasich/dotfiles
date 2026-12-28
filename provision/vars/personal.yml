@@ -5,3 +5,8 @@ git_name: Denise Ratasich
 has_local_llm: true
 use_keepassxc: true
 sync_config_path: ~/Sync/configs
+
+# fish plugins (fisher): powerline prompt + friends
+# see dot_config/fish/conf.d/bobthe.fish for the theme settings
+fish_plugins:
+  - oh-my-fish/theme-bobthefish # powerline prompt

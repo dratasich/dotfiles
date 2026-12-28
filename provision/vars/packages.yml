@@ -3,6 +3,7 @@
 packages_arch:
   - git
   - fish
+  - fisher # fish plugin manager
   - neovim
   - kitty
   - atuin

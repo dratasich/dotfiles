@@ -43,6 +43,15 @@
         name: "{{ lookup('ansible.builtin.env', 'USER') }}"
         shell: /usr/bin/fish
 
+    - name: Install fish plugins (powerline prompt, themes)
+      become: false
+      ansible.builtin.shell:
+        cmd: |
+          for plugin in {{ fish_plugins | default([]) | join(' ') }}; do
+            fish -c "fisher list" | grep -q -- "$plugin" || fish -c "fisher install $plugin"
+          done
+      when: fish_plugins | default([]) | length > 0
+
     - name: Enable syncthing user service
       become: false
       ansible.builtin.systemd:
